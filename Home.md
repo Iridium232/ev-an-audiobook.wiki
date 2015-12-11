@@ -20,7 +20,7 @@ There are two types of objects in the database. One is the User object. The othe
 
 ###The User Object
 
-This object stores users along with their name, username, and password (hashed for security). It is used to authenticate users.
+This object stores users along with their name, username, and password (hashed and salted for security). It is used to authenticate users.
 
 var userSchema = new Schema({
   name: String,
@@ -32,7 +32,16 @@ var userSchema = new Schema({
 
 ###The SavedText Object
 
-This object stores text items according to their user and the name the user gave these texts.
+This object stores text items according to their user and the name the user gave these texts. Each one is associated with one and only one user. The "title" is the name the user gave to save the text. "text" is the text saved to be read later. "created","due", and "completed" are not used at all. They are merely relics of my adaptation of the List-o-Matic example code.
+
+var textSchema = new Schema({
+  user: {type: ObjectId, ref: 'users'},
+  title: String,
+  text: String,
+  created: {type: Date, default: Date.now},
+  due: {type: Date, default: Date.now},
+  completed: Boolean,
+});
 
 ##Future Work
 
