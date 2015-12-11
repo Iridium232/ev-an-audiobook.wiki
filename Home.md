@@ -1,7 +1,8 @@
 #Welcome to the everything-an-audiobook wiki!
 
 This app was created by Joshua Reynolds. It was his final project for Dr. Zappala's CS360 class at BYU.
-It is hosted at:
+
+It is hosted at: ec2-54-84-216-105.compute-1.amazonaws.com:3000​
 
 ##Description:
 
