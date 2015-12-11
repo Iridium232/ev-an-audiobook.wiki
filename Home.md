@@ -23,15 +23,11 @@ There are two types of objects in the database. One is the User object. The othe
 
 This object stores users along with their name, username, and password (hashed and salted for security). It is used to authenticate users.
 
-var userSchema = new Schema({
-
-  name: String,
-
-  username: {type: String, index: true, unique: true},
-
-  password_hash: String,
-
-});
+    var userSchema = new Schema({
+      name: String,
+      username: {type: String, index: true, unique: true},
+      password_hash: String,
+    });
 
 
 
