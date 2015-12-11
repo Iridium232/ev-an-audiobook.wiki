@@ -20,7 +20,7 @@ The app must start with a login page so that users can see their stored texts an
 
 [[images/Reader.png]]
 
-Once logged in, users can access the Reader page. The reader page has some instructions on top as well as a count of the number of stored texts this user has. There is a box below that can be filled with text. When the Save button is pressed, the user can name the text and archive it for later. Archived texts are stored below the reader in a list and can be retrieved with a double click. When the Read button is pressed, a request is made to the VozMe service which will open another window to play the sound of the text being read. 
+Once logged in, users can access the Reader page. The reader page has some instructions on top as well as a count of the number of stored texts this user has. There is a box below that can be filled with text. When the Save button is pressed, the user can name the text and archive it for later. Archived texts are stored below the reader in a list and can be retrieved with a double click. When the Read button is pressed, a request is made to the VozMe api which will return another window to play the sound of the text being read. 
 
 ### About page
 
