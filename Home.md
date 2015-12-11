@@ -10,17 +10,23 @@ It is hosted at: ec2-54-84-216-105.compute-1.amazonaws.com:3000​
 
 This app provides a much needed ad-free text to speech service. It is useful and handy for auditory learners (like the author) who retain information much better by hearing it spoken aloud. Unfortunately, nobody has time to read aloud to them as they sit leisurely back in a hammock. It also helps people on the go who can absorb information while commuting, traveling or even shoveling snow. It can save lots of time. It allows users to store texts and come back to them later. All you need is an internet connection!
 
+###Home Page
+
 [[images/Home.png]]
 
 The app must start with a login page so that users can see their stored texts and retrieve them right away. The home page is simple and has a short description of what is on there
+
+###Reader
 
 [[images/Reader.png]]
 
 Once logged in, users can access the Reader page. The reader page has some instructions on top as well as a count of the number of stored texts this user has. There is a box below that can be filled with text. When the Save button is pressed, the user can name the text and archive it for later. Archived texts are stored below the reader in a list and can be retrieved with a double click. When the Read button is pressed, a request is made to the VozMe service which will open another window to play the sound of the text being read. 
 
+### About page
+
 [[images/About.png]]
 
-The app also has an About page that is a much-condensed version of this wiki.
+The app also has an About page that is a much-condensed version of this wiki. It gives a little description of the site and why I made it. It aslo directs attention to the license published by the text-to-speech service, Vozme, that they require to be displayed whenever their service is used on another site. That is their conditions for using their free service.
 
 
 ##Database Schemas
